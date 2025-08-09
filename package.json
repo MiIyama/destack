@@ -25,6 +25,7 @@
     "analyze": "ANALYZE=true npm run build:next",
     "screenshots": "npm run screenshots -w scripts",
     "preview": "npm run preview -w scripts",
+    "extract-content": "ts-node-dev scripts/extract-content.ts",
     "pretty": "pretty-quick --staged",
     "test:e2e": "npm run test:e2e:next && npm run test:e2e:react",
     "test:e2e:next": "npm run test:e2e:dev:next && npm run test:e2e:build:next",
